@@ -1,0 +1,10 @@
+# KiCad backups and local history
+*-backups/
+**/production/backups/
+.history/
+
+# KiCad caches, lock files and per-user settings
+fp-info-cache
+~*.lck
+*.bak
+*.kicad_prl

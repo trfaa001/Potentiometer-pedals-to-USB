@@ -1,0 +1,6 @@
+{
+  // KiCad keeps its own local-history git repo here; hide it from Source Control.
+  "git.ignoredRepositories": [
+    "Scrapped/potsToUSBPCB/.history"
+  ]
+}
