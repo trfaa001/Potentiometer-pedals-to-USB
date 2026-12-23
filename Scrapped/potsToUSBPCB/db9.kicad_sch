@@ -1448,8 +1448,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 144.78 95.25 90)
+		(lib_id "power:GND")
+		(at 144.78 95.25 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1458,9 +1458,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "596c2b38-3601-4af4-9b84-5d5d72fe83e7")
-		(property "Reference" "#PWR020"
-			(at 148.59 95.25 0)
+		(uuid "300b3a02-28ab-410c-94d8-c36d01baffd9")
+		(property "Reference" "#PWR034"
+			(at 138.43 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1470,7 +1470,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "GND"
 			(at 140.97 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1478,7 +1478,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -1503,7 +1503,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 144.78 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1515,7 +1515,86 @@
 			)
 		)
 		(pin "1"
-			(uuid "fe983890-d6e3-4e10-8dae-663bdee2836f")
+			(uuid "e339bf8b-189b-4e28-baf8-6c0be2930ce9")
+		)
+		(instances
+			(project "potsToUSBPCB"
+				(path "/e0aec140-1909-462e-85a4-6ae2a9e75021/5bdafc78-c38d-428a-bc1e-a771f21b2171"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 160.02 97.79 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a171ac02-c861-4d51-8feb-c8d9748e35d6")
+		(property "Reference" "#PWR020"
+			(at 156.21 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 163.83 97.7899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 160.02 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d98daa3-d690-4da7-8ca6-a075f38d9995")
 		)
 		(instances
 			(project "potsToUSBPCB"
@@ -1687,8 +1766,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 160.02 105.41 90)
+		(lib_id "power:+5V")
+		(at 160.02 105.41 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1697,9 +1776,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b07def20-675c-4103-ac2f-2e461f61df29")
-		(property "Reference" "#PWR06"
-			(at 166.37 105.41 0)
+		(uuid "c47af7f5-beaf-45a8-a290-84207fd7a327")
+		(property "Reference" "#PWR026"
+			(at 156.21 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1709,7 +1788,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "+5V"
 			(at 163.83 105.4099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1717,7 +1796,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -1742,7 +1821,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 160.02 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1754,86 +1833,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5ad3f1d1-c130-45b8-92cd-cc65bbeee979")
-		)
-		(instances
-			(project "potsToUSBPCB"
-				(path "/e0aec140-1909-462e-85a4-6ae2a9e75021/5bdafc78-c38d-428a-bc1e-a771f21b2171"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 160.02 97.79 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "be7d3ed5-387a-4c2c-800d-d5b773b6c564")
-		(property "Reference" "#PWR026"
-			(at 166.37 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 163.83 97.7899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d0fce379-a32d-4186-9f14-635ca2132c86")
+			(uuid "7b1eb24c-1f54-42f0-9828-e08a89a98a37")
 		)
 		(instances
 			(project "potsToUSBPCB"
@@ -2502,7 +2502,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100NF"
+		(property "Value" "0.1uF"
 			(at 123.19 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)

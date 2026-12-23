@@ -1665,7 +1665,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 118.11 86.868 90)
 			(hide yes)
 			(show_name no)
@@ -2143,7 +2143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 142.24 102.108 90)
 			(hide yes)
 			(show_name no)
@@ -2222,7 +2222,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 118.11 79.248 90)
 			(hide yes)
 			(show_name no)
@@ -2458,7 +2458,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 142.24 90.932 90)
 			(hide yes)
 			(show_name no)
@@ -2686,7 +2686,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "MF-R075"
+		(property "Value" "ERB-RE0R50V"
 			(at 120.65 62.2299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2697,7 +2697,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Imported:FUS_MF-R075_BRN"
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric"
 			(at 118.11 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2721,7 +2721,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "https://industrial.panasonic.com/cdbs/www-data/pdf/AFA0000/AFA0000C7.pdf"
 			(at 118.11 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2789,7 +2789,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 121.92 124.968 90)
 			(hide yes)
 			(show_name no)
