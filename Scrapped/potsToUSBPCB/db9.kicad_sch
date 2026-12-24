@@ -1099,16 +1099,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "DB9 / RS232"
-		(exclude_from_sim no)
-		(at 151.638 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "0dd50375-0f08-4090-b63c-13024cb16b1a")
-	)
 	(text "Double check with working model\n"
 		(exclude_from_sim no)
 		(at 97.536 87.63 0)
@@ -1717,7 +1707,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 79.0448 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1878,7 +1868,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 93.6752 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2271,7 +2261,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 127 101.092 90)
 			(hide yes)
 			(show_name no)
@@ -2351,7 +2341,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 120.65 102.108 90)
 			(hide yes)
 			(show_name no)
@@ -2431,7 +2421,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 113.03 97.028 90)
 			(hide yes)
 			(show_name no)
@@ -2513,7 +2503,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 120.3452 110.49 0)
 			(hide yes)
 			(show_name no)
